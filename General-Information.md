@@ -4,7 +4,7 @@ The Purpose:
    of user's that want to play the game. Next, the game will request all
    of the players' names. All of the players will then choose a class to
    play the game with. Once we have our names and classes the game will begin
-   The game is turn based and combat will not begin until the player 1 attacks  
+   The game is turn based and combat will not begin until the player 1 attacks 
    player 2. Both players will have 3 abilities and 1 special move. Special moves
    are only allowed 3 times per game. Once combat is started both players will take turns 
    attacking until a player's health reaches zero. When the fight ends, the player(s) will be 
